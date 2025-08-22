@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>You're Invited!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="invitation-container">
+    <h1>You're Invited!</h1>
+    <p class="event-title">🌸 Emily's Baby Shower 🌸</p>
+    <p class="event-details">
+      📅 Date: Saturday, September 14, 2025<br/>
+      🕒 Time: 3:00 PM - 6:00 PM<br/>
+      📍 Location: 123 Garden Lane, Springfield
+    </p>
+    <p class="rsvp">Please RSVP by September 1st</p>
+    <a href="mailto:emily@example.com" class="rsvp-button">RSVP Now</a>
+  </div>
+</body>
+</html>
